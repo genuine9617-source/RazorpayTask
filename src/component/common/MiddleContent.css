@@ -1,0 +1,62 @@
+.middle-content {
+  position: absolute;
+  top: 10%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 100;
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.middle-content-wrapper {
+  position: relative;
+  z-index: 100;
+  text-align: center;
+  padding: 0 1rem;
+  pointer-events: auto;
+}
+
+.middle-content-subtitle {
+  color: #bef264;
+  font-weight: 500;
+  font-size: 1.125rem;
+  margin-bottom: 0.75rem;
+}
+
+.middle-content-title {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.middle-content-title-bold {
+  font-weight: 800;
+}
+
+.middle-content-button {
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.middle-content-button:hover {
+  background-color: #1d4ed8;
+}
+
+@media (min-width: 768px) {
+  .middle-content-title {
+    font-size: 3.75rem;
+  }
+}
